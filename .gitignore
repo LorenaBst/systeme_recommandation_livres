@@ -4,8 +4,8 @@ nuage_bote_medianes_nb_votes.png
 nuage_note_mediane.png
 nuage_points_notes.png
 nuage_v2.png
-*.pptx
 *.numbers
+*.png
 exploration_livres.ipynb
 exploration.ipynb
 visualisations.ipynb
@@ -16,5 +16,9 @@ sprint4.ipynb
 visualisations.ipynb
 exploration_livres.ipynb
 exploration.ipynb
-
+jointure.ipynb
+livres.py
+donnees_utilisateurs.json
+/presentations
+/brouillons
 

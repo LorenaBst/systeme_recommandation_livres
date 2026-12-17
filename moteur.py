@@ -11,7 +11,7 @@ from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.neighbors import NearestNeighbors
 
 # Paramètres figés après les essais V2
-CHEMIN_DONNEES = Path(__file__).parent / "donnees_livres" / "livres_recommandation.csv"
+CHEMIN_DONNEES = Path(__file__).parent / "livres_recommandation.csv"
 SEUIL_SUJET_GENERIQUE = 0.10
 SEUIL_PONDERATION_NOTES = 6
 POIDS_CATEGORIE_V2 = 0.0
